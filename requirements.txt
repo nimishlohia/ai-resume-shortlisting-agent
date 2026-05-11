@@ -1,0 +1,10 @@
+streamlit
+crewai
+google-genai
+sentence-transformers
+PyMuPDF
+python-docx
+reportlab
+pydantic
+python-dotenv
+torchvision
